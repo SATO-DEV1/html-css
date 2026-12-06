@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iframes</title>
+    <style>
+        iframe {
+            width: 400px;
+            height: 150px;
+            border: 2px solid black;
+        }
+    </style>
+
+</head>
+
+<body>
+    <h1>Meu Site principal
+
+    </h1>
+
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugiat voluptatibus aliquid ut itaque amet earum,
+        impedit autem incidunt ipsam asperiores velit maxime soluta labore, minima repudiandae consequatur ipsa dolore
+        eaque. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Molestias est, voluptate, eum odit debitis
+        repellendus itaque reprehenderit earum quod voluptas optio placeat incidunt atque? Inventore doloremque at ad
+        provident iure.</p>
+    <!--- Para colocar mais segurança no iframe  e nao coletar dados para outros sites use o sandbox="sandbox" e também o referrerpolicy="no-referrer-when-dowgrade"  O referrerpolicy deve ser colocado no elemento principal .
+    Há varios outras configurações disponíveis para o sandbox. -->
+
+    <iframe src="./paginas-extras/pag004.html" frameborder="0" sandbox="sandbox"
+        referrerpolicy="no-refere-when-dowgrade">
+        <p>Seu navegador não é compatível .</p>
+
+    </iframe>
+
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quae vel id dolorum dicta est velit quas error
+        distinctio atque nobis, rem molestiae quasi ex enim laudantium odit nostrum maiores! Similique? Lorem ipsum
+        dolor sit amet consectetur adipisicing elit. Officiis quia, dolores asperiores velit dolor, mollitia quasi non,
+        nulla nostrum nesciunt eligendi inventore ipsum maxime quos suscipit illo modi quibusdam beatae.</p>
+
+</body>
+
+</html>
